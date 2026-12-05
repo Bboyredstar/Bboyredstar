@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hey there 👋
 
-<!--
-**Bboyredstar/Bboyredstar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer based in Tbilisi, Georgia 🇬🇪.
 
-Here are some ideas to get you started:
+### Technologies I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** JavaScript, TypeScript
+- **Frameworks & Runtime:** React, Meteor, Node.js
+- **Databases & Search:** MongoDB, Atlas Search
+
+Currently exploring PostgreSQL, LLM integration, and AI-powered applications.
+
+I enjoy solving technical problems, exploring new technologies, and building useful software.
