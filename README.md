@@ -1,13 +1,30 @@
-## Hey there 👋
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Tima Leonov — Software Engineer, Tbilisi, Georgia" width="100%"/>
+</p>
 
-I'm a software developer based in Tbilisi, Georgia 🇬🇪.
+I build web applications and enjoy tackling technical problems across frontend and backend development. I'm currently exploring PostgreSQL, LLM integration, and AI-powered applications.
 
-### Technologies I work with
+### Tech stack
 
-- **Languages:** JavaScript, TypeScript
-- **Frameworks & Runtime:** React, Meteor, Node.js
-- **Databases & Search:** MongoDB, Atlas Search
+<p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-142335?style=flat-square&amp;logo=typescript&amp;logoColor=68a5ff"/>
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-142335?style=flat-square&amp;logo=javascript&amp;logoColor=f7df1e"/>
+  <img alt="React" src="https://img.shields.io/badge/React-142335?style=flat-square&amp;logo=react&amp;logoColor=61dafb"/>
+  <img alt="Meteor" src="https://img.shields.io/badge/Meteor-142335?style=flat-square&amp;logo=meteor&amp;logoColor=ff6b6b"/>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-142335?style=flat-square&amp;logo=nodedotjs&amp;logoColor=7fcf76"/>
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-142335?style=flat-square&amp;logo=mongodb&amp;logoColor=47c678"/>
+  <img alt="Atlas Search" src="https://img.shields.io/badge/Atlas%20Search-142335?style=flat-square&amp;logo=mongodb&amp;logoColor=47c678"/>
+</p>
 
-Currently exploring PostgreSQL, LLM integration, and AI-powered applications.
+**Currently exploring:** PostgreSQL · LLM integration · AI-powered applications
 
-I enjoy solving technical problems, exploring new technologies, and building useful software.
+### GitHub activity
+
+<p align="center">
+  <img width="49%" alt="GitHub public activity statistics" src="https://github-readme-stats.vercel.app/api?username=Bboyredstar&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=101b2b&amp;title_color=2dd4bf&amp;text_color=c6d7e3&amp;icon_color=2dd4bf&amp;custom_title=Public%20activity"/>
+  <img width="49%" alt="Languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bboyredstar&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=101b2b&amp;title_color=2dd4bf&amp;text_color=c6d7e3&amp;custom_title=Public%20repo%20languages"/>
+</p>
+
+[![GitHub contribution activity over the last 31 days](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Bboyredstar&bg_color=101b2b&color=c6d7e3&line=2dd4bf&point=9de8d9&area=true&area_color=2dd4bf&hide_border=true&custom_title=Contribution%20activity&height=250)](https://github.com/Bboyredstar?tab=overview)
+
+<sub>These widgets use publicly available GitHub data. Language statistics describe public repositories, not my full professional stack.</sub>
