@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">Tima Leonov — Software Engineer</title>
+  <desc id="desc">A dark graphite and teal developer profile banner, with an animated abstract connection network.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b2b"/><stop offset="1" stop-color="#0a111c"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#1cbaa7" stop-opacity=".22"/><stop offset="1" stop-color="#1cbaa7" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#60a5fa" stop-opacity=".25"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#91b7d2" stroke-opacity=".07"/></pattern>
+    <clipPath id="clip"><rect width="840" height="220" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="840" height="220" fill="url(#bg)"/>
+    <rect width="840" height="220" fill="url(#grid)"/>
+    <ellipse cx="694" cy="111" rx="230" ry="163" fill="url(#glow)"/>
+    <path d="M0 218H840" stroke="#2dd4bf" stroke-width="3" stroke-opacity=".85"/>
+    <rect x="1" y="1" width="838" height="218" rx="15" fill="none" stroke="#273c50" stroke-width="2"/>
+    <g transform="translate(45 37)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <circle cx="5" cy="5" r="4" fill="#2dd4bf"/>
+      <text x="19" y="10" font-size="11" font-weight="600" letter-spacing="2.2" fill="#a3e6dc">GITHUB / BBOYREDSTAR</text>
+    </g>
+    <text x="44" y="110" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="55" font-weight="700" letter-spacing="-2" fill="#f4f8fc">Tima Leonov</text>
+    <text x="46" y="145" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="23" font-weight="500" fill="#a9c7d5">Software Engineer</text>
+    <path d="M46 172h26" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="83" y="177" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" fill="#99adbf">Tbilisi, Georgia</text>
+    <g transform="translate(592 37)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 35 64 0 130 36 130 108 65 145 0 109Z" stroke="#70cfcd" stroke-opacity=".36" stroke-width="1.5"/>
+      <path d="M0 35 65 72 130 36M65 72V145M64 0V44M0 109 38 87M130 108 92 87" stroke="#70cfcd" stroke-opacity=".36" stroke-width="1.5"/>
+      <path d="M65 28 103 50 103 94 65 116 27 94 27 50Z" fill="#132e3b" stroke="#2dd4bf" stroke-width="2"/>
+      <path d="m55 61-12 11 12 11m20-22 12 11-12 11m-5-28-10 34" stroke="#b4f5e8" stroke-width="3"/>
+      <g fill="#2dd4bf" stroke="#122231" stroke-width="2"><circle cx="0" cy="35" r="5"/><circle cx="64" cy="0" r="5"/><circle cx="130" cy="36" r="5"/><circle cx="130" cy="108" r="5"/><circle cx="65" cy="145" r="5"/><circle cx="0" cy="109" r="5"/></g>
+      <circle cx="0" cy="35" r="5" fill="#a7f3d0" opacity="0"><animate attributeName="opacity" values="0;.9;0" dur="3.8s" repeatCount="indefinite"/><animate attributeName="r" values="5;12;5" dur="3.8s" repeatCount="indefinite"/></circle>
+      <circle cx="130" cy="108" r="5" fill="#a7f3d0" opacity="0"><animate attributeName="opacity" values="0;.8;0" dur="3.8s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="r" values="5;12;5" dur="3.8s" begin="1.8s" repeatCount="indefinite"/></circle>
+      <path d="M130 36h30l14-14h24M130 108h30l14 14h24M0 35h-28M0 109h-28" stroke="url(#line)" stroke-opacity=".65" stroke-width="1.5"/>
+      <g fill="#2dd4bf" opacity=".65"><circle cx="198" cy="22" r="3"/><circle cx="198" cy="122" r="3"/><circle cx="-28" cy="35" r="3"/><circle cx="-28" cy="109" r="3"/></g>
+    </g>
+  </g>
+</svg>
