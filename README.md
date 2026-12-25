@@ -22,10 +22,9 @@ I build web applications across frontend and backend, with a focus on practical 
 ### GitHub activity
 
 <p align="center">
-  <img width="49%" alt="GitHub public activity statistics" src="https://github-stats-extended.vercel.app/api?username=Bboyredstar&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=101b2b&amp;title_color=2dd4bf&amp;text_color=c6d7e3&amp;icon_color=2dd4bf&amp;custom_title=Public%20activity"/>
-  <img width="49%" alt="Languages in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bboyredstar&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=101b2b&amp;title_color=2dd4bf&amp;text_color=c6d7e3&amp;custom_title=Public%20repo%20languages"/>
+  <img width="100%" alt="GitHub total contributions and contribution streaks" src="https://streak-stats.demolab.com/?user=Bboyredstar&amp;hide_border=true&amp;border_radius=8&amp;background=101b2b&amp;stroke=314a5e&amp;ring=2dd4bf&amp;fire=2dd4bf&amp;currStreakNum=f4f8fc&amp;sideNums=f4f8fc&amp;currStreakLabel=2dd4bf&amp;sideLabels=c6d7e3&amp;dates=99adbf&amp;card_width=840&amp;card_height=170"/>
 </p>
 
 [![GitHub contribution activity over the last 31 days](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Bboyredstar&bg_color=101b2b&color=c6d7e3&line=2dd4bf&point=9de8d9&area=true&area_color=2dd4bf&hide_border=true&custom_title=Contribution%20activity%20-%20last%2031%20days&height=280)](https://github.com/Bboyredstar?tab=overview)
 
-<sub>These widgets use publicly available GitHub data. Language statistics describe public repositories, not my full professional stack.</sub>
+<sub>Activity is based on the contribution data visible on my GitHub profile.</sub>
